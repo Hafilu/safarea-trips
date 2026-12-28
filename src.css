@@ -190,6 +190,15 @@ dialog::backdrop{background:#160f0cbd;backdrop-filter:blur(6px)}
 .paper>p:not(.tag){font-size:17px;line-height:1.5;margin-top:12px}
 .paper .cta{background:var(--brown);color:var(--cream);font-size:13px}
 .paper .cta:hover{background:var(--rust)}
+.paper .cta:disabled{cursor:wait;opacity:.75}
+#enquiry-error,#other-hint{color:var(--rust)}
+#enquiry-error a{text-decoration:underline;overflow-wrap:anywhere}
+#enquiry-success{text-align:center;padding:30px 0 12px}
+#enquiry-success>svg{margin:auto;width:58px;height:58px;stroke-width:1;color:var(--rust)}
+#thanks-title{margin:18px 0 12px;outline:none}
+#thanks-title em{color:var(--rust)}
+#enquiry-success p{font-size:18px;max-width:30ch;margin:auto;text-wrap:balance}
+#enquiry-success button{margin-top:26px;min-width:145px}
 form{gap:16px;font-size:15px}
 label{min-width:0}
 input,select,textarea{display:block;min-width:0;width:100%;border:1px solid #2e1e1745;border-radius:0;margin-top:4px;padding:9px;font-size:16px;min-height:43px;background:white;color:var(--brown)}

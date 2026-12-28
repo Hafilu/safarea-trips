@@ -10,11 +10,11 @@ Edit src.css for styles. Run `npm install` and `npm run build` to regenerate sty
 
 ## Navigation
 
-Our Story, Six Countries, Travel styles, How your journey begins, Our services, Featured packages and Safaréa stories link to sections on the page. Destination cards, travel style links and package enquiries preselect the relevant options in the trip enquiry form. Menu and hero actions use data-open attributes. The form builds a WhatsApp draft for +7 706 654 5969. The visitor sends the message from WhatsApp. The site has no form database.
+Our Story, Six Countries, Travel styles, How your journey begins, Our services, Featured packages and Safaréa stories link to sections on the page. Destination cards, travel style links and package enquiries preselect the relevant options in the trip enquiry form. Menu and hero actions use data-open attributes. The form sends enquiries to safarea.trips@gmail.com through FormSubmit. The WhatsApp links still open direct chats.
 
 How your journey begins sits between Travel styles and Our services. The menu links to it as How it works. The artwork is inline SVG. The five steps follow a horizontal route that turns vertical below 768px. The plane follows the scroll position and stays still with reduced motion.
 
-Our services groups eight services into four stacked panels. Each pair has two photos and two cream text tiles. Small screens use a single column. Short screens and reduced motion use normal scrolling. Each service button opens the shared enquiry form and names the service in the WhatsApp draft.
+Our services groups eight services into four stacked panels. Each pair has two photos and two cream text tiles. Small screens use a single column. Short screens and reduced motion use normal scrolling. Each service button opens the shared enquiry form and names the service in the email.
 
 Featured packages compares Kazakhstan Classic and Kazakhstan Signature. The cards in index.html supply the duration and public starting price to the itinerary drawer. The itinerary text and daily images are in packages.js. The inclusion and exclusion lists are in index.html. Switching to another destination clears the Kazakhstan package selection.
 
@@ -25,6 +25,10 @@ Safaréa stories combines five guest photos and three Facebook reels. Covers loa
 Lenis 1.3.32 and its MIT license are bundled in assets/lenis. On devices with a fine pointer, smooth-scroll.js eases wheel input using lerp 0.09 and wheelMultiplier 0.9. destinations.js limits the landing gesture to the start of the horizontal gallery. Touch, keyboard and dialog scrolling use the browser’s default behavior. Reduced motion disables Lenis.
 
 The paper plane in assets/plane-cursor.svg uses the tip at (2, 2) as its hotspot. Links, form fields and draggable galleries keep their interaction cursors.
+
+## Email enquiries
+
+The form posts to FormSubmit from the hosted site. The recipient is set in the form action in index.html. Use the public website URL for activation, since local file previews do not provide a website origin. The first submission triggers a confirmation email to the recipient. Activate the form from that inbox and verify a second test enquiry arrives before directing visitors to it. The success screen indicates provider acceptance, not inbox delivery.
 
 ## Static hosting
 
@@ -44,7 +48,7 @@ The guest photos and footage come from the Safaréa collection. The landscape fi
 - valley.webp — [Elene Chekurishvili](https://unsplash.com/photos/2gghQbZZYTs)
 - alpine-lake.webp — [Etienne Dayer](https://unsplash.com/photos/sVUKZbc09-U)
 
-The first three destination cards use larger versions of the alpine lake, riders and Samarkand photos above. ImageGen created the other three landscapes using these references.
+The Kazakhstan card uses the supplied autumn view of Lake Kaindy. The next two destination cards use larger versions of the riders and Samarkand photos above. ImageGen created the other three landscapes using these references.
 
 - destinations/svaneti.webp — Safaréa's Georgia travel poster
 - services/baku.webp — [Zulfugar Karimov](https://unsplash.com/photos/Sl9m93lxb3Q), shared by the Azerbaijan card and the third services panel

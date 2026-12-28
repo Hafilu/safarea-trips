@@ -171,11 +171,25 @@ function initDestinations(section) {
   initWheelScroll(onWheel);
   window.addEventListener('pointerdown', release, {passive:true});
   window.addEventListener('keydown', release);
+  // A tap can start a long anchor scroll. Only pause a real vertical swipe.
+  let startTouch;
   window.addEventListener('touchstart', event => {
     release();
-    approaching = travel > 0 && event.touches.length === 1 &&
-      !document.querySelector('dialog[open]') && section.getBoundingClientRect().top > .5;
+    startTouch = travel && event.touches.length === 1 &&
+      !document.querySelector('dialog[open]') && section.getBoundingClientRect().top > .5
+      ? event.touches[0] : null;
   }, {passive:true});
+  window.addEventListener('touchmove', event => {
+    if (!startTouch || event.touches.length !== 1) return;
+    const dx = startTouch.clientX - event.touches[0].clientX;
+    const dy = startTouch.clientY - event.touches[0].clientY;
+    if (Math.max(Math.abs(dx), Math.abs(dy)) < 8) return;
+    approaching = dy > Math.abs(dx);
+    startTouch = null;
+  }, {passive:true});
+  document.addEventListener('click', event => {
+    if (event.target.closest('a[href^="#"]')) release();
+  }, true);
   window.addEventListener('scroll', draw, {passive:true});
   window.addEventListener('resize', measure);
   motion.addEventListener('change', measure);

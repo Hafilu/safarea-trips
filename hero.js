@@ -4,6 +4,12 @@ const form = document.querySelector('#trip-form');
 const fields = form.elements;
 const enquiryTitle = document.getElementById('plan-title');
 const defaultTitle = enquiryTitle.textContent;
+const enquiry = document.getElementById('enquiry');
+const confirmation = document.getElementById('enquiry-success');
+const submitError = document.getElementById('enquiry-error');
+const sendButton = form.querySelector('button[type="submit"]');
+const sendLabel = sendButton.querySelector('span');
+const otherHint = document.getElementById('other-hint');
 const dismiss = document.querySelector('#dismiss');
 
 for (const dialog of document.querySelectorAll('dialog')) {
@@ -28,6 +34,7 @@ function openPanel(id) {
   if (id === 'enquiry') {
     setEarliestDate();
     syncPackageField();
+    syncOtherHint();
   }
   panel.showModal();
   panel.scrollTop = 0;
@@ -39,6 +46,10 @@ document.addEventListener('click', event => {
   if (!action) return;
   if (action.hasAttribute('data-close')) {
     action.closest('dialog').close();
+    return;
+  }
+  if (action.dataset.open === 'enquiry' && sendButton.disabled) {
+    openPanel('enquiry');
     return;
   }
   if (action.dataset.country) {
@@ -64,6 +75,12 @@ function syncPackageField() {
 }
 fields.country.addEventListener('change', syncPackageField);
 
+function syncOtherHint() {
+  otherHint.hidden = fields.country.value !== 'Other' && fields.travelStyle.value !== 'Other';
+}
+fields.country.addEventListener('change', syncOtherHint);
+fields.travelStyle.addEventListener('change', syncOtherHint);
+
 // Leave a visitor's own party size alone when switching styles.
 function setTravelParty() {
   if (fields.group.dataset.edited) return;
@@ -73,8 +90,9 @@ fields.group.addEventListener('input', () => { fields.group.dataset.edited = 'tr
 fields.travelStyle.addEventListener('change', setTravelParty);
 
 fields.phone.addEventListener('input', () => fields.phone.setCustomValidity(''));
-form.addEventListener('submit', event => {
+form.addEventListener('submit', async event => {
   event.preventDefault();
+  if (sendButton.disabled || form.hidden) return;
   setEarliestDate();
   const phone = fields.phone.value.trim();
   if (!/^\+?[\d ().-]+$/.test(phone) || !/^\d{7,15}$/.test(phone.replace(/\D/g, ''))) {
@@ -82,23 +100,68 @@ form.addEventListener('submit', event => {
   }
   if (!form.reportValidity()) return;
   const date = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' }).format(fields.date.valueAsDate);
-  const message = [
-    form.dataset.service
-      ? 'Hello Safaréa Trips! I’m interested in ' + form.dataset.service.toLowerCase() + '.'
-      : 'Hello Safaréa Trips! I’d like to plan a private trip.',
-    '',
-    'Name: ' + fields.guest.value.trim(),
-    'WhatsApp: ' + phone,
-    'Destination: ' + fields.country.value,
-    ...(fields.tour.value ? ['Package: ' + fields.tour.value] : []),
-    ...(fields.travelStyle.value ? ['Travel style: ' + fields.travelStyle.value] : []),
-    'Travellers: ' + fields.group.value,
-    'Preferred date: ' + date,
-    fields.note.value.trim()
-  ].join('\n').trim();
-  const url = new URL('https://wa.me/77066545969');
-  url.searchParams.set('text', message);
-  window.open(url.href, '_blank', 'noopener,noreferrer');
+  const payload = {
+    _subject: fields._subject.value,
+    _honey: fields._honey.value,
+    name: fields.guest.value.trim(),
+    'WhatsApp number': phone,
+    Destination: fields.country.value,
+    ...(form.dataset.service && {Service: form.dataset.service}),
+    ...(fields.tour.value && {Package: fields.tour.value}),
+    ...(fields.travelStyle.value && {'Travel style': fields.travelStyle.value}),
+    Travellers: fields.group.value,
+    'Preferred date': date,
+    message: fields.note.value.trim()
+  };
+
+  submitError.hidden = true;
+  for (const control of form.elements) control.disabled = true;
+  sendLabel.textContent = 'Sending…';
+  form.setAttribute('aria-busy', 'true');
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 20000);
+  try {
+    const endpoint = new URL(form.action);
+    endpoint.pathname = '/ajax' + endpoint.pathname;
+    const response = await fetch(endpoint, {
+      method: 'POST',
+      headers: {'Content-Type':'application/json', Accept:'application/json'},
+      body: JSON.stringify(payload),
+      signal: controller.signal
+    });
+    const result = await response.json();
+    if (!response.ok || (result.success !== true && result.success !== 'true') ||
+        /activat|confirm your email/i.test(result.message || '')) {
+      throw new Error('Enquiry not confirmed');
+    }
+    form.reset();
+    delete fields.group.dataset.edited;
+    delete form.dataset.service;
+    syncPackageField();
+    syncOtherHint();
+    if (enquiry.open) {
+      form.hidden = enquiryTitle.hidden = true;
+      confirmation.hidden = false;
+      enquiry.setAttribute('aria-labelledby', 'thanks-title');
+      enquiry.scrollTop = 0;
+      document.getElementById('thanks-title').focus({preventScroll:true});
+    }
+  } catch {
+    submitError.hidden = false;
+    if (enquiry.open) submitError.scrollIntoView({block:'nearest'});
+  } finally {
+    clearTimeout(timer);
+    form.removeAttribute('aria-busy');
+    for (const control of form.elements) control.disabled = false;
+    sendLabel.textContent = 'Send enquiry';
+  }
+});
+
+enquiry.addEventListener('close', () => {
+  submitError.hidden = true;
+  confirmation.hidden = true;
+  form.hidden = enquiryTitle.hidden = false;
+  enquiry.setAttribute('aria-labelledby', 'plan-title');
 });
 
 // Let an oversized hero scroll normally so its controls remain reachable at high zoom.
