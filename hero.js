@@ -89,6 +89,37 @@ function setTravelParty() {
 fields.group.addEventListener('input', () => { fields.group.dataset.edited = 'true'; });
 fields.travelStyle.addEventListener('change', setTravelParty);
 
+function enquiryDetails() {
+  const date = new Intl.DateTimeFormat('en-GB', {dateStyle:'long', timeZone:'UTC'}).format(fields.date.valueAsDate);
+  return {
+    name: fields.guest.value.trim(),
+    'WhatsApp number': fields.phone.value.trim(),
+    Destination: fields.country.value,
+    ...(form.dataset.service && {Service: form.dataset.service}),
+    ...(fields.tour.value && {Package: fields.tour.value}),
+    ...(fields.travelStyle.value && {'Travel style': fields.travelStyle.value}),
+    Travellers: fields.group.value,
+    'Preferred date': date,
+    message: fields.note.value.trim()
+  };
+}
+
+const accessKey = fields.access_key.value.trim();
+const draftLink = submitError.querySelector('a');
+if (!accessKey) sendLabel.textContent = 'Open email draft';
+
+function openDraft() {
+  if (!form.reportValidity()) return;
+  const body = Object.entries(enquiryDetails()).map(([key, value]) => key + ': ' + value).join('\r\n');
+  location.href = draftLink.href + '?subject=' + encodeURIComponent(fields.subject.value) +
+    '&body=' + encodeURIComponent(body);
+}
+
+draftLink.addEventListener('click', event => {
+  event.preventDefault();
+  openDraft();
+});
+
 fields.phone.addEventListener('input', () => fields.phone.setCustomValidity(''));
 form.addEventListener('submit', async event => {
   event.preventDefault();
@@ -99,39 +130,29 @@ form.addEventListener('submit', async event => {
     fields.phone.setCustomValidity('Enter a WhatsApp number with 7 to 15 digits, including the country code.');
   }
   if (!form.reportValidity()) return;
-  const date = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' }).format(fields.date.valueAsDate);
-  const payload = {
-    _subject: fields._subject.value,
-    _honey: fields._honey.value,
-    name: fields.guest.value.trim(),
-    'WhatsApp number': phone,
-    Destination: fields.country.value,
-    ...(form.dataset.service && {Service: form.dataset.service}),
-    ...(fields.tour.value && {Package: fields.tour.value}),
-    ...(fields.travelStyle.value && {'Travel style': fields.travelStyle.value}),
-    Travellers: fields.group.value,
-    'Preferred date': date,
-    message: fields.note.value.trim()
-  };
+  if (!accessKey) return openDraft();
+  const payload = new FormData();
+  payload.set('access_key', accessKey);
+  payload.set('subject', fields.subject.value);
+  if (fields.botcheck.checked) payload.set('botcheck', '1');
+  for (const [name, value] of Object.entries(enquiryDetails())) payload.set(name, value);
 
   submitError.hidden = true;
   for (const control of form.elements) control.disabled = true;
   sendLabel.textContent = 'Sending…';
   form.setAttribute('aria-busy', 'true');
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 20000);
+  const slow = setTimeout(() => { sendLabel.textContent = 'Still sending…'; }, 9000);
+  const timer = setTimeout(() => controller.abort(), 30000);
   try {
-    const endpoint = new URL(form.action);
-    endpoint.pathname = '/ajax' + endpoint.pathname;
-    const response = await fetch(endpoint, {
+    const response = await fetch(form.action, {
       method: 'POST',
-      headers: {'Content-Type':'application/json', Accept:'application/json'},
-      body: JSON.stringify(payload),
+      headers: {Accept:'application/json'},
+      body: payload,
       signal: controller.signal
     });
     const result = await response.json();
-    if (!response.ok || (result.success !== true && result.success !== 'true') ||
-        /activat|confirm your email/i.test(result.message || '')) {
+    if (!response.ok || result.success !== true) {
       throw new Error('Enquiry not confirmed');
     }
     form.reset();
@@ -150,6 +171,7 @@ form.addEventListener('submit', async event => {
     submitError.hidden = false;
     if (enquiry.open) submitError.scrollIntoView({block:'nearest'});
   } finally {
+    clearTimeout(slow);
     clearTimeout(timer);
     form.removeAttribute('aria-busy');
     for (const control of form.elements) control.disabled = false;
@@ -164,9 +186,44 @@ enquiry.addEventListener('close', () => {
   enquiry.setAttribute('aria-labelledby', 'plan-title');
 });
 
-// Let an oversized hero scroll normally so its controls remain reachable at high zoom.
 const hero = document.querySelector('.hero');
 const story = document.querySelector('#story');
+
+// Keep the original header in the sticky hero and show its compact version
+// outside the hero's stacking context when the visitor scrolls back up.
+function initReturningHeader() {
+  const mast = hero.querySelector('.mast');
+  const bar = mast.cloneNode(true);
+  bar.classList.add('returning');
+  bar.inert = true;
+  document.body.append(bar);
+  let last = window.scrollY;
+
+  function onScroll() {
+    const y = Math.max(0, Math.min(window.scrollY, document.documentElement.scrollHeight - innerHeight));
+    if (document.querySelector('dialog[open]')) {
+      last = y;
+      return;
+    }
+    // Leave a little tolerance for touch jitter and smooth scrolling.
+    if (story.getBoundingClientRect().top >= mast.offsetHeight || y === 0) {
+      bar.inert = true;
+    } else if (bar.inert && y < last) {
+      if (last - y < 24) return;
+      bar.inert = false;
+    } else if (!bar.inert && y > last) {
+      if (y - last < 14) return;
+      bar.inert = true;
+    }
+    last = y;
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', onScroll);
+  bar.querySelector('.brand').addEventListener('click', () => { bar.inert = true; });
+}
+initReturningHeader();
+
+// Let an oversized hero scroll normally so its controls remain reachable at high zoom.
 function fitHero() {
   hero.classList.toggle('over-height', hero.offsetHeight > window.innerHeight + 1);
 }
