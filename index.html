@@ -1,0 +1,843 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#291912">
+  <title>Safaréa Trips — Private journeys from Almaty</title>
+  <meta name="description" content="Plan a private journey with Safaréa Trips, an Almaty travel company exploring six countries across Central Asia and the Caucasus.">
+  <link rel="icon" href="assets/mark.png">
+  <link rel="stylesheet" href="assets/lenis/lenis.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="hero.js"></script>
+  <script defer src="assets/flags/swiper-bundle.min.js"></script>
+  <script defer src="flags.js"></script>
+  <script defer src="assets/lenis/lenis.min.js"></script>
+  <script defer src="smooth-scroll.js"></script>
+  <script defer src="destinations.js"></script>
+  <script defer src="journey.js"></script>
+  <script defer src="packages.js"></script>
+  <script defer src="stories.js"></script>
+  <script defer src="footer.js"></script>
+</head>
+<body id="top">
+  <svg class="absolute size-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 21 21 3M7 3h14v14"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m4 4 16 16M20 4 4 20"/></symbol>
+    <symbol id="compass" viewBox="0 0 64 64">
+      <circle cx="32" cy="32" r="13"/>
+      <path d="m29 26 3-24 3 24 15-12-12 15 24 3-24 3 12 15-15-12-3 24-3-24-15 12 12-15L2 32l24-3-12-15Z"/>
+      <path d="M2 32h60M32 2v60M14 14l36 36m0-36L14 50"/>
+    </symbol>
+  </svg>
+  <main>
+    <section class="hero relative isolate grid overflow-hidden" aria-labelledby="headline">
+      <div class="collage absolute inset-0 -z-10" aria-hidden="true">
+        <div class="photo" style="--x:0%;--y:0%;--w:14.86111%;--h:22.11111%;--X:0%;--Y:0%;--W:34%;--H:13%;--delay:374ms"><img src="assets/images/canyon.webp" alt="" style="object-position:50% 50%"></div>
+        <div class="photo" style="--x:0%;--y:22.11111%;--w:14.86111%;--h:33.88889%;--X:0%;--Y:13%;--W:34%;--H:17%;--delay:285ms"><img src="assets/images/snow-day.webp" alt="" style="object-position:50% 50%"></div>
+        <div class="photo" style="--x:0%;--y:56%;--w:14.86111%;--h:19.77778%;--X:0%;--Y:60%;--W:34%;--H:12%;--delay:294ms"><img src="assets/images/cathedral.webp" alt="" style="object-position:50% 53%"></div>
+        <div class="photo" style="--x:0%;--y:75.77778%;--w:14.86111%;--h:24.22222%;--X:0%;--Y:72%;--W:34%;--H:14%;--delay:369ms"><img src="assets/images/lookout.webp" alt="" style="object-position:50% 55%"></div>
+        <div class="photo" style="--x:14.86111%;--y:0%;--w:16.38889%;--h:28.88889%;--X:34%;--Y:0%;--W:32%;--H:17%;--delay:289ms"><img src="assets/images/park-walk.webp" alt="" style="object-position:50% 61%"></div>
+        <div class="photo" style="--x:14.86111%;--y:28.88889%;--w:16.38889%;--h:19.33333%;--X:34%;--Y:17%;--W:32%;--H:10%;--delay:190ms"><img src="assets/images/tea.webp" alt="" style="object-position:50% 49%"></div>
+        <div class="photo" style="--x:14.86111%;--y:48.22222%;--w:16.38889%;--h:29.88889%;--X:0%;--Y:30%;--W:34%;--H:15%;--delay:194ms"><img src="assets/images/peaks.webp" alt="" style="object-position:50% 52%"></div>
+        <div class="photo" style="--x:14.86111%;--y:78.11111%;--w:16.38889%;--h:21.88889%;--X:34%;--Y:73%;--W:32%;--H:14%;--delay:307ms"><img src="assets/images/family.webp" alt="" style="object-position:50% 54%"></div>
+        <div class="photo" style="--x:31.25%;--y:0%;--w:19.44444%;--h:23.33333%;--X:66%;--Y:0%;--W:34%;--H:12%;--delay:255ms"><img src="assets/images/samarkand.webp" alt="" style="object-position:50% 50%"></div>
+        <div class="photo" style="--x:50.69444%;--y:0%;--w:18.05556%;--h:23.33333%;--X:66%;--Y:12%;--W:34%;--H:15%;--delay:256ms"><img src="assets/images/bridge.webp" alt="" style="object-position:50% 68%"></div>
+        <div class="photo" style="--x:31.25%;--y:23.33333%;--w:37.5%;--h:51.66667%;--X:34%;--Y:27%;--W:32%;--H:32%;--delay:5ms"><img src="assets/images/lake.webp" alt="" style="object-position:50% 50%" fetchpriority="high"></div>
+        <div class="photo" style="--x:31.25%;--y:75%;--w:21.66667%;--h:25%;--X:0%;--Y:86%;--W:34%;--H:14%;--delay:248ms"><img src="assets/images/horses.webp" alt="" style="object-position:50% 50%"></div>
+        <div class="photo" style="--x:52.91667%;--y:75%;--w:15.83333%;--h:25%;--X:34%;--Y:87%;--W:32%;--H:13%;--delay:253ms"><img src="assets/images/canyon-road.webp" alt="" style="object-position:50% 53%"></div>
+        <div class="photo" style="--x:68.75%;--y:0%;--w:15%;--h:26.11111%;--X:66%;--Y:27%;--W:34%;--H:14%;--delay:294ms"><img src="assets/images/frozen-lake.webp" alt="" style="object-position:50% 74%"></div>
+        <div class="photo" style="--x:68.75%;--y:26.11111%;--w:15%;--h:23.11111%;--X:66%;--Y:41%;--W:34%;--H:12%;--delay:188ms"><img src="assets/images/valley.webp" alt="" style="object-position:50% 50%"></div>
+        <div class="photo" style="--x:68.75%;--y:49.22222%;--w:15%;--h:31.44444%;--X:0%;--Y:45%;--W:34%;--H:15%;--delay:196ms"><img src="assets/images/couple.webp" alt="" style="object-position:50% 80%"></div>
+        <div class="photo" style="--x:68.75%;--y:80.66667%;--w:15%;--h:19.33333%;--X:66%;--Y:70%;--W:34%;--H:8%;--delay:312ms"><img src="assets/images/lunch.webp" alt="" style="object-position:50% 49%"></div>
+        <div class="photo" style="--x:83.75%;--y:0%;--w:16.25%;--h:21.77778%;--X:66%;--Y:78%;--W:34%;--H:10%;--delay:371ms"><img src="assets/images/cable-car.webp" alt="" style="object-position:50% 45%"></div>
+        <div class="photo" style="--x:83.75%;--y:21.77778%;--w:16.25%;--h:31.77778%;--X:66%;--Y:53%;--W:34%;--H:17%;--delay:283ms"><img src="assets/images/snow-portrait.webp" alt="" style="object-position:50% 49%"></div>
+        <div class="photo" style="--x:83.75%;--y:53.55556%;--w:16.25%;--h:20.55556%;--X:34%;--Y:59%;--W:32%;--H:14%;--delay:286ms"><img src="assets/images/alpine-lake.webp" alt="" style="object-position:50% 60%"></div>
+        <div class="photo" style="--x:83.75%;--y:74.11111%;--w:16.25%;--h:25.88889%;--X:66%;--Y:88%;--W:34%;--H:12%;--delay:362ms"><img src="assets/images/riding.webp" alt="" style="object-position:50% 45%"></div>
+      </div>
+      <header class="mast flex items-center justify-between relative">
+        <div class="cluster flex items-center">
+          <button class="tag menu-trigger inline-flex items-center" data-open="menu" aria-haspopup="dialog" aria-controls="menu" aria-label="Menu">
+            <span class="bars" aria-hidden="true"></span><span>Menu</span>
+          </button>
+          <span class="detail place">Almaty, Kazakhstan</span>
+        </div>
+        <a class="brand absolute flex items-center" href="#top" aria-label="Safaréa Trips home">
+          <img src="assets/mark.png" alt="" width="220" height="205">
+          <span>Safaréa <small>Trips</small></span>
+        </a>
+        <div class="cluster flex items-center">
+          <a class="detail phone" href="https://wa.me/77066545969" target="_blank" rel="noopener" title="Chat on WhatsApp">+7 706 654 5969</a>
+          <button class="tag plan inline-flex items-center" data-open="enquiry" aria-haspopup="dialog">Plan a trip <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+      </header>
+      <div class="intro text-center self-center">
+        <p class="eyebrow tag flex items-center justify-center">Central Asia &amp; the Caucasus</p>
+        <h1 id="headline"><span>From Almaty,</span> <em>with love</em></h1>
+        <p class="summary">We’re Safaréa Trips, a travel company based in Almaty. <br>We plan private journeys across six countries.</p>
+        <a class="cta tag inline-flex items-center justify-center" href="#story">Our story <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <nav class="foot relative flex items-center justify-between" aria-label="Explore Safaréa">
+        <a class="tag inline-flex items-center" href="#destinations">Six countries</a>
+        <a class="down absolute rounded-full grid place-items-center" href="#story" aria-label="Discover our story">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1v22M3 14l9 9 9-9"/></svg>
+        </a>
+        <a class="tag memories inline-flex items-center" href="#reviews">Guest memories
+          <span class="memory-arrow rounded-full grid place-items-center"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4 20 20M6 20h14V6"/></svg></span>
+        </a>
+      </nav>
+    </section>
+
+    <section id="story" class="story relative text-center" aria-labelledby="story-title">
+      <div class="story-intro relative">
+        <p class="tag">Our story</p>
+        <h2 id="story-title">We started Safaréa in Almaty, <br><span class="whitespace-nowrap">the city</span> we call <em>home.</em></h2>
+        <p class="story-description">We’ve welcomed more than 30 families to Central Asia and the Caucasus. Some come for the mountains, others for long lunches over tea. We plan each journey around your idea of a good day.</p>
+        <button class="story-plan tag inline-flex items-center" data-open="enquiry" aria-haspopup="dialog">
+          <svg viewBox="0 0 176 40" aria-hidden="true">
+            <circle cx="156" cy="20" r="18"/>
+            <path d="M0 20h164m-6-6 6 6-6 6"/>
+          </svg>
+          Plan a trip
+        </button>
+      </div>
+      <div class="story-gallery grid items-start" role="group" tabindex="0" aria-label="Scenes from our trips">
+        <div class="photo"><img src="assets/images/lake.webp" loading="lazy" alt="A small boat on a turquoise lake reflecting a pine forest"></div>
+        <div class="photo"><img src="assets/images/snowfall.webp" loading="lazy" alt="A guest in a burgundy coat tossing snow into the mountain air"></div>
+        <div class="photo"><img src="assets/images/park-walk.webp" loading="lazy" alt="A family walking hand in hand through a snow-covered park"></div>
+        <div class="photo"><img src="assets/images/tea.webp" loading="lazy" alt="Red tea pouring from a blue teapot into a glass"></div>
+      </div>
+    </section>
+
+    <section id="numbers" class="numbers relative grid" aria-labelledby="numbers-title">
+      <h2 id="numbers-title" class="tag flex items-center">Safaréa in numbers</h2>
+      <dl class="grid">
+        <div>
+          <dt class="tag">Years of experience</dt>
+          <dd><span data-count>2</span></dd>
+        </div>
+        <div>
+          <dt class="tag">Families hosted</dt>
+          <dd><span data-count>30</span><span class="plus">+</span></dd>
+        </div>
+        <div>
+          <dt class="tag">Countries</dt>
+          <dd><span data-count>6</span><span class="plus">+</span></dd>
+        </div>
+        <div>
+          <dt class="tag">Guest support</dt>
+          <dd><span data-count>24</span>/7</dd>
+        </div>
+      </dl>
+    </section>
+
+    <div id="flags" class="flags" role="group" aria-label="Country flags">
+      <div class="swiper" tabindex="0" aria-label="Scroll through flags" role="group">
+        <div class="swiper-wrapper">
+          <ul class="swiper-slide">
+            <li><img src="assets/flags/kz.svg" width="64" height="48" alt="Kazakhstan" draggable="false"><svg class="path" viewBox="0 0 120 52" aria-hidden="true"><path d="M1 33Q60 -3 119 33"/></svg></li>
+            <li><img src="assets/flags/uz.svg" width="64" height="48" alt="Uzbekistan" draggable="false"><svg class="path" viewBox="0 0 120 52" aria-hidden="true"><path d="M1 33Q60 -3 119 33"/><path class="plane" d="M73 15q0 1.8-6 1.8h-4l-7 9h-2l3.5-9H52L49 20h-1l1-5-1-5h1l3 3.2h5.5L54 4.3h2l7 8.9h4q6 0 6 1.8Z"/></svg></li>
+            <li><img src="assets/flags/ge.svg" width="64" height="48" alt="Georgia" draggable="false"><svg class="path" viewBox="0 0 120 52" aria-hidden="true"><path d="M1 33Q60 -3 119 33"/></svg></li>
+            <li><img src="assets/flags/am.svg" width="64" height="48" alt="Armenia" draggable="false"><svg class="path" viewBox="0 0 120 52" aria-hidden="true"><path d="M1 33Q60 -3 119 33"/></svg></li>
+            <li><img src="assets/flags/az.svg" width="64" height="48" alt="Azerbaijan" draggable="false"><svg class="path" viewBox="0 0 120 52" aria-hidden="true"><path d="M1 33Q60 -3 119 33"/><path class="plane" d="M73 15q0 1.8-6 1.8h-4l-7 9h-2l3.5-9H52L49 20h-1l1-5-1-5h1l3 3.2h5.5L54 4.3h2l7 8.9h4q6 0 6 1.8Z"/></svg></li>
+            <li><img src="assets/flags/kg.svg" width="64" height="48" alt="Kyrgyzstan" draggable="false"><svg class="path" viewBox="0 0 120 52" aria-hidden="true"><path d="M1 33Q60 -3 119 33"/></svg></li>
+            <li><img src="assets/flags/tj.svg" width="64" height="48" alt="Tajikistan" draggable="false"><svg class="path" viewBox="0 0 120 52" aria-hidden="true"><path d="M1 33Q60 -3 119 33"/></svg></li>
+            <li><img src="assets/flags/eg.svg" width="64" height="48" alt="Egypt" draggable="false"><svg class="path" viewBox="0 0 120 52" aria-hidden="true"><path d="M1 33Q60 -3 119 33"/><path class="plane" d="M73 15q0 1.8-6 1.8h-4l-7 9h-2l3.5-9H52L49 20h-1l1-5-1-5h1l3 3.2h5.5L54 4.3h2l7 8.9h4q6 0 6 1.8Z"/></svg></li>
+            <li><img src="assets/flags/in.svg" width="64" height="48" alt="India" draggable="false"><svg class="path" viewBox="0 0 120 52" aria-hidden="true"><path d="M1 33Q60 -3 119 33"/></svg></li>
+          </ul>
+        </div>
+      </div>
+      <button class="flag-toggle" type="button" hidden aria-label="Pause flags">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12m6-12v12"/><path d="M8 5v14l11-7z"/></svg>
+      </button>
+    </div>
+
+    <section id="destinations" aria-labelledby="destinations-title">
+      <div class="destination-stage">
+        <header class="text-center">
+          <svg class="summits" viewBox="0 0 120 44" aria-hidden="true">
+            <path d="M39 25a12 12 0 0 1 23-5M50 3v5M39 6l3 4M31 14l5 2M61 6l-3 4M69 14l-5 2"/>
+            <path d="M3 36h11l19-14 10 7 16-11 8 5 8-8 30 21h12M32 36l11-7m6 7 18-13m-10 8 6 1 8-6 4 3 7-4 9 7m-70 4 11-8 4 3m-1 10h23m6 0h14m5 0h4"/>
+            <path d="M88 9q4 0 6 3 2-4 6-5m1 10q3-1 5 1 1-3 4-4"/>
+          </svg>
+          <h2 id="destinations-title">Explore our <em>destinations</em></h2>
+        </header>
+        <div class="destination-track">
+          <article class="destination" aria-label="Kazakhstan">
+            <img src="assets/images/destinations/kazakhstan.webp" alt="A turquoise lake among the pines at Kaindy" loading="lazy">
+            <div class="destination-copy">
+              <h3>Kazakhstan</h3>
+              <p class="fare">From $375<span>per person</span></p>
+              <p class="destination-note">Walk among the pines beside Lake Kaindy’s turquoise water.</p>
+            </div>
+            <button class="book" data-open="enquiry" data-country="Kazakhstan" aria-label="Book now in Kazakhstan" aria-haspopup="dialog">Book now</button>
+          </article>
+          <article class="destination" aria-label="Kyrgyzstan">
+            <img src="assets/images/destinations/kyrgyzstan.webp" alt="Horse riders crossing a mountain stream" loading="lazy">
+            <div class="destination-copy">
+              <h3>Kyrgyzstan</h3>
+              <p class="fare">From $500<span>per person</span></p>
+              <p class="destination-note">Ride through alpine meadows and cross mountain streams.</p>
+            </div>
+            <button class="book" data-open="enquiry" data-country="Kyrgyzstan" aria-label="Book now in Kyrgyzstan" aria-haspopup="dialog">Book now</button>
+          </article>
+          <article class="destination" aria-label="Uzbekistan">
+            <img src="assets/images/destinations/uzbekistan.webp" alt="Sunlight on the tiled façade of the Registan" loading="lazy">
+            <div class="destination-copy">
+              <h3>Uzbekistan</h3>
+              <p class="fare">From $450<span>per person</span></p>
+              <p class="destination-note">Follow the blue mosaics around Samarkand’s Registan Square.</p>
+            </div>
+            <button class="book" data-open="enquiry" data-country="Uzbekistan" aria-label="Book now in Uzbekistan" aria-haspopup="dialog">Book now</button>
+          </article>
+          <article class="destination" aria-label="Georgia">
+            <img src="assets/images/destinations/svaneti.webp" alt="Svan stone towers on a green hillside below the snowy Caucasus peaks" loading="lazy">
+            <div class="destination-copy">
+              <h3>Georgia</h3>
+              <p class="fare">From $500<span>per person</span></p>
+              <p class="destination-note">Hike across green ridges in the Georgian Caucasus.</p>
+            </div>
+            <button class="book" data-open="enquiry" data-country="Georgia" aria-label="Book now in Georgia" aria-haspopup="dialog">Book now</button>
+          </article>
+          <article class="destination" aria-label="Azerbaijan">
+            <img src="assets/images/services/baku.webp" alt="Sunset reflecting off Baku’s Flame Towers above the Caspian waterfront" loading="lazy">
+            <div class="destination-copy">
+              <h3>Azerbaijan</h3>
+              <p class="fare">From $500<span>per person</span></p>
+              <p class="destination-note">Wander Baku’s Old City, then watch dusk settle over the Caspian.</p>
+            </div>
+            <button class="book" data-open="enquiry" data-country="Azerbaijan" aria-label="Book now in Azerbaijan" aria-haspopup="dialog">Book now</button>
+          </article>
+          <article class="destination" aria-label="Armenia">
+            <img src="assets/images/destinations/khor-virap.webp" alt="Khor Virap monastery in warm light beneath snow-capped Mount Ararat" loading="lazy">
+            <div class="destination-copy">
+              <h3>Armenia</h3>
+              <p class="fare">From $520<span>per person</span></p>
+              <p class="destination-note">Take in the view of Mount Ararat from Khor Virap.</p>
+            </div>
+            <button class="book" data-open="enquiry" data-country="Armenia" aria-label="Book now in Armenia" aria-haspopup="dialog">Book now</button>
+          </article>
+        </div>
+        <div class="destination-progress" aria-hidden="true"><div></div></div>
+      </div>
+    </section>
+
+    <section id="travel-styles" aria-labelledby="styles-title">
+      <div class="styles-layout">
+        <h2 id="styles-title" class="tag flex items-center">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#compass"/></svg>
+          Travel styles
+        </h2>
+        <div class="style-item current">
+          <h3>
+            <button type="button" id="style-family" class="style-toggle" aria-expanded="true" aria-controls="panel-family">
+              Family holidays<span aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="style-panel" id="panel-family" role="region" aria-labelledby="style-family">
+            <div class="style-inner">
+              <div class="style-photo photo"><img src="assets/images/styles/family.webp" alt="Five family members on the steps of a wooden A-frame cabin" loading="lazy"></div>
+              <p>We plan around your children’s ages, with time for a snowball fight or a lazy lunch.</p>
+              <button type="button" class="style-plan tag" data-open="enquiry" data-style="Family holidays" aria-haspopup="dialog">
+                Plan a family trip<svg aria-hidden="true" viewBox="0 0 28 24"><path d="M1 12h25M16 2l10 10-10 10"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="style-item">
+          <h3>
+            <button type="button" id="style-honeymoon" class="style-toggle" aria-expanded="false" aria-controls="panel-honeymoon">
+              Honeymoons<span aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="style-panel" id="panel-honeymoon" role="region" aria-labelledby="style-honeymoon" inert>
+            <div class="style-inner">
+              <div class="style-photo photo"><img src="assets/images/styles/honeymoon.webp" alt="A couple at a snowy mountain lookout" loading="lazy"></div>
+              <p>Take a slow morning in Almaty, a quiet walk by the lake and a table for two at sunset.</p>
+              <button type="button" class="style-plan tag" data-open="enquiry" data-style="Honeymoons" aria-haspopup="dialog">
+                Plan a honeymoon<svg aria-hidden="true" viewBox="0 0 28 24"><path d="M1 12h25M16 2l10 10-10 10"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="style-item">
+          <h3>
+            <button type="button" id="style-group" class="style-toggle" aria-expanded="false" aria-controls="panel-group">
+              Group trips<span aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="style-panel" id="panel-group" role="region" aria-labelledby="style-group" inert>
+            <div class="style-inner">
+              <div class="style-photo photo"><img src="assets/images/styles/group.webp" alt="Three friends sharing a cable car ride in the mountains" loading="lazy"></div>
+              <p>Pick a few places everyone wants to see. We’ll sort out the rides, shared meals and time to explore apart.</p>
+              <button type="button" class="style-plan tag" data-open="enquiry" data-style="Group trips" aria-haspopup="dialog">
+                Plan a group trip<svg aria-hidden="true" viewBox="0 0 28 24"><path d="M1 12h25M16 2l10 10-10 10"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="style-item">
+          <h3>
+            <button type="button" id="style-solo" class="style-toggle" aria-expanded="false" aria-controls="panel-solo">
+              Solo travel<span aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="style-panel" id="panel-solo" role="region" aria-labelledby="style-solo" inert>
+            <div class="style-inner">
+              <div class="style-photo photo"><img src="assets/images/styles/solo.webp" alt="A traveller walking down a wooden stairway into a mountain valley" loading="lazy"></div>
+              <p>Set your own pace. Meet a local guide for a morning walk, then spend the afternoon exploring on your own.</p>
+              <button type="button" class="style-plan tag" data-open="enquiry" data-style="Solo travel" aria-haspopup="dialog">
+                Plan a solo trip<svg aria-hidden="true" viewBox="0 0 28 24"><path d="M1 12h25M16 2l10 10-10 10"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="style-item">
+          <h3>
+            <button type="button" id="style-corporate" class="style-toggle" aria-expanded="false" aria-controls="panel-corporate">
+              Corporate trips<span aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="style-panel" id="panel-corporate" role="region" aria-labelledby="style-corporate" inert>
+            <div class="style-inner">
+              <div class="style-photo photo"><img src="assets/images/styles/corporate.webp" alt="Conference attendees seated around a panel discussion in Davos" loading="lazy"></div>
+              <p>Bring the team together for a mountain walk after meetings. We’ll coordinate transfers, group meals and outings.</p>
+              <button type="button" class="style-plan tag" data-open="enquiry" data-style="Corporate trips" aria-haspopup="dialog">
+                Plan a team trip<svg aria-hidden="true" viewBox="0 0 28 24"><path d="M1 12h25M16 2l10 10-10 10"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="journey" aria-labelledby="journey-title">
+      <svg class="contours" viewBox="0 0 240 128" aria-hidden="true">
+        <g id="contour-lines">
+          <path d="M-5 114C38 93 53 113 87 79S133 61 161 31Q176 14 215-5"/>
+          <path d="M-5 92C28 71 55 91 77 65S126 43 148 21Q163 5 181-5"/>
+          <path d="M-5 69C19 54 42 71 67 49S104 32 139-5"/>
+        </g>
+      </svg>
+      <svg class="contours" viewBox="0 0 240 128" aria-hidden="true"><use href="#contour-lines"/></svg>
+      <h2 id="journey-title">
+        <svg viewBox="0 0 120 56" aria-hidden="true">
+          <path d="M3 45 18 39 36 24 47 32 70 9 82 22 86 21 99 35 116 43M27 44 43 34 47 32M60 42 75 30 82 22M70 9 66 21 68 23 55 37M67 14 57 29 49 34M74 15 80 23 76 21M37 26 30 35 25 37M86 22 82 30 83 32 76 38M89 26 94 35 104 41M12 47H42M51 47H74M84 46H108M33 51H64M71 51H83"/>
+          <path d="M19 24a12 12 0 0 1 24-1M31 6V2M19 10l-3-4M12 19l-5-1M44 10l3-4M50 19l5-1"/>
+        </svg>
+        <span>How your <em>journey begins</em></span>
+        <svg viewBox="0 0 120 56" aria-hidden="true">
+          <g id="journey-fir">
+            <path d="M0 0V36M0 0Q-2 8-6 12L-2 11Q-5 17-9 20L-4 19Q-6 25-12 29L0 26 11 29Q5 23 4 19L9 20Q4 16 2 11L6 12Q2 7 0 0"/>
+          </g>
+          <use href="#journey-fir" transform="translate(28 17) scale(.75)"/>
+          <use href="#journey-fir" transform="translate(46 5) scale(1.1)"/>
+          <use href="#journey-fir" transform="translate(64 22) scale(.6)"/>
+          <path d="M3 45H74M18 50H57M65 50H96M73 42Q85 30 98 36L117 43M64 15q7-1 10 4 3-7 10-8M88 24q5-2 9 2 1-6 8-7M88 9q4-1 6 2 1-4 6-5"/>
+        </svg>
+      </h2>
+      <p>From your first message to your final destination, we take care of every detail.</p>
+      <div class="journey-route">
+        <ol role="list">
+          <li><span aria-hidden="true">01</span><h3>Enquire</h3><p>Tell us about your dream holiday.</p></li>
+          <li><span aria-hidden="true">02</span><h3>Personalise</h3><p>We craft an itinerary around you.</p></li>
+          <li><span aria-hidden="true">03</span><h3>Confirm</h3><p>Finalise your journey and arrangements.</p></li>
+          <li><span aria-hidden="true">04</span><h3>Travel</h3><p>Pack your bags. We’ll handle the rest.</p></li>
+          <li><span aria-hidden="true">05</span><h3>Experience</h3><p>Make memories that stay with you.</p></li>
+        </ol>
+        <svg aria-hidden="true" class="flight">
+          <path class="flight-path"/>
+          <g class="paper-plane">
+            <path d="M-28-14 30 0-12 18-15 5Z"/>
+            <path d="M-15 5 30 0-9 10-12 18Z"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <section id="services" aria-labelledby="services-title">
+      <h2 id="services-title" class="sr-only">Our services</h2>
+      <div class="service-panel" id="services-planning">
+        <article class="service-cell">
+          <div class="service-mark" aria-hidden="true">
+            <svg viewBox="0 0 80 48"><path d="M2 43h31M9 43l14-17 5 5 13-21 23 33h13M21 43l7-12m7-11 4 2 4-4 6 4M6 35l6-7 5 1M44 43c18-5-15-6 3-12"/><circle cx="16" cy="14" r="6"/><path d="M54 11c6-1 11-5 15-8l-4 10 1 5-6-6-6-1 15-8m-9 9-3 5" /></svg>
+            <span>01</span>
+          </div>
+          <h3>Custom trip <em>planning</em></h3>
+          <p>Tell us your dates and what you love. We’ll build a route around both.</p>
+          <button class="tag" type="button" data-open="enquiry" aria-haspopup="dialog">
+            Plan my trip <svg aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+        </article>
+        <div class="service-photo photo"><img src="assets/images/services/charyn-canyon.webp" alt="" loading="lazy"></div>
+        <div class="service-photo photo"><img src="assets/images/saty-cabin.webp" alt="" loading="lazy"></div>
+        <article class="service-cell">
+          <div class="service-mark" aria-hidden="true">
+            <svg viewBox="0 0 80 48"><path d="M2 43h76M15 43 37 5l22 38m-39 0 17-30 17 30M29 28h16m-12 15V32h8v11m-4-11v11M9 43V28m-6 8 6-16 6 16H3m58-1 6-14 6 14H61m1-8 5-14 5 14m-5 8v8M46 20v-9h5v17M33 22h8"/></svg>
+            <span>02</span>
+          </div>
+          <h3>Places to <em>stay</em></h3>
+          <p>Choose a city hotel, a private apartment or a cabin in the mountains.</p>
+          <button class="tag" type="button" data-open="enquiry" aria-haspopup="dialog">
+            Find a stay <svg aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+        </article>
+        <div class="service-compass" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#compass"/></svg></div>
+      </div>
+      <div class="service-panel" id="services-transport">
+        <article class="service-cell">
+          <div class="service-mark" aria-hidden="true">
+            <svg viewBox="0 0 80 48"><path d="M1 28 17 9l9 11L37 6l13 15 8-9 19 17M12 15l5 2 4-3m10 0 6 2 4-5M6 43h68M19 37h-5v-7l9-2 7-8h19l7 8 10 3v6h-6M29 37h21M27 28l5-6h15l5 6H27m12 0v-6"/><circle cx="24" cy="38" r="5"/><circle cx="55" cy="38" r="5"/></svg>
+            <span>03</span>
+          </div>
+          <h3>Private <em>transport</em></h3>
+          <p>Choose your stops along the way. We’ll arrange a car and driver for your route.</p>
+          <button class="tag" type="button" data-open="enquiry" aria-haspopup="dialog">
+            Arrange a driver <svg aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+        </article>
+        <div class="service-photo photo"><img src="assets/images/services/mountain-road.webp" alt="" loading="lazy"></div>
+        <div class="service-photo photo"><img src="assets/images/services/flight.webp" alt="" loading="lazy"></div>
+        <article class="service-cell">
+          <div class="service-mark" aria-hidden="true">
+            <svg viewBox="0 0 80 48"><path d="M6 43h68M5 34h13m-5-5h10m-1 9h13M15 21l8-1 7 2 12-7-17-6 6-2 21 3 12-6c7-3 13 1 6 5L37 27l-10 2zM45 23l-4 12 5-2 9-15"/></svg>
+            <span>04</span>
+          </div>
+          <h3>Airport <em>transfers</em></h3>
+          <p>We’ll meet you at arrivals and take you back in time for your flight home.</p>
+          <button class="tag" type="button" data-open="enquiry" aria-haspopup="dialog">
+            Plan a transfer <svg aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+        </article>
+        <div class="service-compass" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#compass"/></svg></div>
+      </div>
+      <div class="service-panel" id="services-guides">
+        <article class="service-cell">
+          <div class="service-mark" aria-hidden="true">
+            <svg viewBox="0 0 80 48"><circle cx="39" cy="18" r="13"/><circle cx="39" cy="17" r="4"/><path d="m30 28 9 11 9-11M21 23h-6L4 43l22-4 25 4 22-5-11-17-7 2M26 39l3-8m22 12-2-12"/></svg>
+            <span>05</span>
+          </div>
+          <h3>Local <em>guides</em></h3>
+          <p>Explore with a local guide who speaks English or Russian.</p>
+          <button class="tag" type="button" data-open="enquiry" aria-haspopup="dialog">
+            Find a guide <svg aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+        </article>
+        <div class="service-photo photo"><img src="assets/images/services/baku.webp" alt="" loading="lazy"></div>
+        <div class="service-photo photo"><img src="assets/images/services/almaty.webp" alt="" loading="lazy"></div>
+        <article class="service-cell">
+          <div class="service-mark" aria-hidden="true">
+            <svg viewBox="0 0 80 48"><g transform="rotate(-12 30 26)"><rect x="16" y="6" width="28" height="36" rx="3"/><circle cx="30" cy="22" r="8"/><ellipse cx="30" cy="22" rx="3" ry="8"/><path d="M22 22h16m-14 13h12"/></g><path d="m45 12 17 4-6 28-10-2m5-18 6 1m-7 4 6 1"/></svg>
+            <span>06</span>
+          </div>
+          <h3>Visa &amp; travel <em>assistance</em></h3>
+          <p>We’ll help you check which documents you need before you travel.</p>
+          <button class="tag" type="button" data-open="enquiry" aria-haspopup="dialog">
+            Ask about visas <svg aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+        </article>
+        <div class="service-compass" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#compass"/></svg></div>
+      </div>
+      <div class="service-panel" id="services-support">
+        <article class="service-cell">
+          <div class="service-mark" aria-hidden="true">
+            <svg viewBox="0 0 80 48"><path d="m3 29 10-17 8 4-11 18zM76 28 67 12l-8 4 10 17zm-58 0 15 13q3 3 6-1m-5-5 7 6q5 3 6-2m-8-9 10 9q4 2 5-3M44 26l10 10q6 2 5-4L44 19l-5 1-6 5q-6 3-6-2l8-9 9-1 13 6 4-1M20 18l12-1m27 15 7-5"/></svg>
+            <span>07</span>
+          </div>
+          <h3>Agency <em>partnerships</em></h3>
+          <p>Travel agents can work with our Almaty team on routes and quotes for their guests.</p>
+          <button class="tag" type="button" data-open="enquiry" aria-haspopup="dialog">
+            Work with us <svg aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+        </article>
+        <div class="service-photo photo"><img src="assets/images/styles/corporate.webp" alt="" loading="lazy"></div>
+        <div class="service-photo photo"><img src="assets/images/styles/group.webp" alt="" loading="lazy"></div>
+        <article class="service-cell">
+          <div class="service-mark" aria-hidden="true">
+            <svg viewBox="0 0 80 48"><path d="M18 28v-5a21 21 0 0 1 42 0v8q0 9-15 9M18 22h6v14h-5q-9 0-9-7 0-7 8-7m42 0h-5v14h5q8 0 8-7t-8-7"/><rect x="37" y="38" width="8" height="4" rx="2"/><path d="M30 18a10 10 0 0 1 19 0q1 9-10 9l-6 4 1-5q-6-4-4-8z"/></svg>
+            <span>08</span>
+          </div>
+          <h3>Guest <em>support</em></h3>
+          <p>Reach our team in Almaty 24/7 if your plans change or you need a hand.</p>
+          <button class="tag" type="button" data-open="enquiry" aria-haspopup="dialog">
+            Get in touch <svg aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+        </article>
+        <div class="service-compass" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#compass"/></svg></div>
+      </div>
+    </section>
+
+    <section id="packages" aria-labelledby="packages-title" aria-roledescription="carousel">
+      <header>
+        <h2 id="packages-title">Featured <em>packages</em>
+          <svg viewBox="0 0 116 76" aria-hidden="true" class="pine">
+            <defs>
+              <g id="pine-twig">
+                <path d="M0 0Q19-7 44-3M7-2Q17-16 29-17M8-2Q18 6 32 7M13-3Q25-15 38-15M15-3Q28 4 40 4M19-4Q29-12 44-12M21-4Q33 2 47 1M24-4Q35-10 49-8M28-4Q43-7 53-4M30-4Q42-2 51-1M3-1Q11-10 21-14M2 0Q12 5 23 7"/>
+              </g>
+            </defs>
+            <path d="M2 58Q39 30 71 27M27 41 47 23M40 35 68 41"/>
+            <use href="#pine-twig" transform="translate(27 42) rotate(-55) scale(.78)"/>
+            <use href="#pine-twig" transform="translate(40 35) rotate(-27)"/>
+            <use href="#pine-twig" transform="translate(57 30) rotate(3)"/>
+            <use href="#pine-twig" transform="translate(47 36) rotate(23)"/>
+            <use href="#pine-twig" transform="translate(38 36) rotate(49) scale(.68)"/>
+            <path d="M31 40Q28 46 33 49M33 47C13 53 37 78 43 71S44 45 33 47ZM28 51Q34 59 40 50M28 56Q36 66 44 55M31 63Q38 70 45 61M31 49Q41 57 42 70M28 52Q30 62 40 71"/>
+          </svg>
+        </h2>
+        <div class="package-arrows">
+          <button aria-label="Previous package" aria-controls="package-list">
+            <svg viewBox="0 0 26 26" aria-hidden="true"><path d="M23 13H3m9-9-9 9 9 9"/></svg>
+          </button>
+          <button aria-label="Next package" aria-controls="package-list">
+            <svg viewBox="0 0 26 26" aria-hidden="true"><path d="M3 13h20m-9-9 9 9-9 9"/></svg>
+          </button>
+        </div>
+      </header>
+      <div class="package-carousel">
+        <div class="swiper-wrapper" id="package-list">
+          <article class="swiper-slide package-card" data-tour="Classic">
+            <div class="photo"><img src="assets/images/services/almaty.webp" loading="lazy" draggable="false" alt="The lights of Almaty beneath snowy peaks at dusk"></div>
+            <p class="package-duration tag">4 days · 4 nights</p>
+            <h3>Kazakhstan <em>Classic</em></h3>
+            <p class="package-summary">Stay in Almaty and explore Charyn Canyon and Kolsai Lake.</p>
+            <div class="package-actions">
+              <p class="package-price">From <span>$375</span> per person</p>
+              <button class="tag" aria-label="View itinerary for Kazakhstan Classic" aria-haspopup="dialog">View itinerary <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            </div>
+          </article>
+          <article class="swiper-slide package-card" data-tour="Signature">
+            <div class="photo cabin"><img src="assets/images/saty-cabin.webp" loading="lazy" draggable="false" alt="A wooden A-frame cabin with a shaded porch and hanging chair"></div>
+            <p class="package-duration tag">5 days · 5 nights</p>
+            <h3>Kazakhstan <em>Signature</em></h3>
+            <p class="package-summary">Spend a night in Saty and ride to Kaindy Lake by UAZ.</p>
+            <div class="package-actions">
+              <p class="package-price">From <span>$450</span> per person</p>
+              <button class="tag" aria-label="View itinerary for Kazakhstan Signature" aria-haspopup="dialog">View itinerary <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            </div>
+          </article>
+        </div>
+      </div>
+      <p class="package-status sr-only" aria-live="polite"></p>
+      <p class="package-terms">Prices vary with travel dates, group size, accommodation and availability. Terms and conditions apply.</p>
+    </section>
+
+    <section id="reviews" tabindex="-1" aria-labelledby="reviews-title">
+      <svg class="topography" viewBox="0 0 300 300" aria-hidden="true">
+        <defs>
+          <path id="ridge" d="M96-5C62 103 188 82 188 164S51 210 17 306"/>
+          <g id="ridges"><use href="#ridge"/><use href="#ridge" x="12"/><use href="#ridge" x="24"/><use href="#ridge" x="36"/></g>
+          <g id="map-lines"><use href="#ridges" x="-96"/><use href="#ridges" x="-48"/><use href="#ridges"/><use href="#ridges" x="48"/><use href="#ridges" x="96"/></g>
+        </defs>
+        <use href="#map-lines"/>
+      </svg>
+      <svg class="topography" viewBox="0 0 300 300" aria-hidden="true"><use href="#map-lines"/></svg>
+      <header>
+        <p class="tag">Guest reviews</p>
+        <h2 id="reviews-title">Safaréa <em>stories</em></h2>
+      </header>
+      <div class="story-reel" role="group" aria-roledescription="carousel" aria-label="Guest videos and photos">
+        <a href="https://www.facebook.com/reel/1474756288055849/" data-title="Fathima &amp; family" data-note="Eight days in Kazakhstan" target="_blank" rel="noopener"><img loading="lazy" src="assets/images/stories/fathima.jpg" alt="Fathima and family in Almaty"></a>
+        <button type="button" data-title="The walk to the peaks" data-story="Fresh snow softens the foothills above Almaty. From the wooden bridge, the mountains feel close enough to touch." data-note="A wooden footbridge leads into the snowy foothills above Almaty."><img loading="lazy" src="assets/images/bridge.webp" alt="Walking across a mountain bridge"></button>
+        <a href="https://www.facebook.com/reel/2072675526743822/" data-title="Dr. Vrinda Praveen &amp; family" data-note="Dr. Vrinda Praveen and her family look back on their trip from the steps of their A-frame cabin." target="_blank" rel="noopener"><img loading="lazy" src="assets/images/styles/family.webp" alt="Dr. Vrinda Praveen and her family outside their A-frame cabin"></a>
+        <button type="button" data-title="The first ride" data-story="A little rider waves from the saddle, with a snowy trail ahead and a whole hillside of pines to explore." data-note="A young rider sets off beneath the snow-covered pines."><img loading="lazy" src="assets/images/riding.webp" alt="A young guest on horseback in winter"></button>
+        <button type="button" data-title="Annu Jose" data-story="Even with the red cliffs behind them, it’s the little traveller in the woolly hat who steals the show in Annu’s family portrait." data-note="A family stop by the river, beneath the red canyon walls."><img loading="lazy" src="assets/images/stories/annu-jose.jpg" class="canyon-family" alt="Annu Jose and family beside a river beneath red canyon cliffs"></button>
+        <button type="button" data-title="Shyama" data-story="A snowy stream winds through the birches. Shyama’s portrait captures the quiet pleasure of a winter walk at your own pace." data-note="A quiet winter walk among the birches."><img loading="lazy" src="assets/images/stories/shyama.jpg" alt="Shyama on a wooden bridge beside a snowy stream and birch trees"></button>
+        <a href="https://www.facebook.com/reel/1521685295960224/" data-title="Resna &amp; family" data-note="Resna and her family share what winter in Kazakhstan was like with kids." target="_blank" rel="noopener"><img loading="lazy" src="assets/images/stories/resna.jpg" alt="Resna and family on their winter trip"></a>
+        <button type="button" data-title="Nefa &amp; Ridha" data-story="One handful of snow, two friends and a burst of laughter. Nefa and Ridha made the most of a sunny winter afternoon." data-note="A clear winter sky and a handful of snow between friends."><img loading="lazy" src="assets/images/snow-day.webp" alt="Nefa and Ridha tossing snow into the air in the mountains"></button>
+      </div>
+      <div class="story-foot">
+        <button type="button" class="prev" aria-label="Previous story"><svg viewBox="0 0 26 26"><path d="M3 13H23m-9-9 9 9-9 9"/></svg></button>
+        <div aria-live="polite" aria-atomic="true">
+          <blockquote>“8 days, incredible places, a super cozy stay, and the friendliest guide!”</blockquote>
+          <a class="tag credit" href="https://www.facebook.com/reel/1474756288055849/" target="_blank" rel="noopener">Fathima &amp; family · Kazakhstan</a>
+        </div>
+        <button type="button" class="next" aria-label="Next story"><svg viewBox="0 0 26 26"><path d="M3 13H23m-9-9 9 9-9 9"/></svg></button>
+      </div>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-title">
+      <header class="faq-intro">
+        <p class="tag">Frequently asked questions</p>
+        <h2 id="faq-title">Before <em>you go</em></h2>
+        <p>Have a question about your trip? We’d love to hear from you.</p>
+        <button type="button" class="tag" data-open="enquiry" aria-haspopup="dialog">
+          Ask our team <svg aria-hidden="true"><use href="#arrow"/></svg>
+        </button>
+      </header>
+      <div class="faq-art" aria-hidden="true">
+        <svg viewBox="0 0 510 170">
+          <path stroke-dasharray="5 6" stroke-width="1.1" d="M-8 63C91 20 155 172 272 102S310 19 309 62C308 100 386 87 449 39"/>
+          <path transform="translate(437 21) rotate(-13)" d="M1 12 44 2 25 31 17 20 1 12M17 20 44 2 13 17 14 27 20 24M17 20 14 27"/>
+        </svg>
+      </div>
+      <div class="faq-list">
+        <details name="faq" open>
+          <summary><span aria-hidden="true">01</span>Can I customise my itinerary?</summary>
+          <p>Yes. Tell us your dates, what you’d love to see and how fast you like to travel. We can swap a city stay for a mountain cabin or add a quiet day by the lake.</p>
+        </details>
+        <details name="faq">
+          <summary><span aria-hidden="true">02</span>What’s included in the package price?</summary>
+          <p>Both Kazakhstan packages include accommodation, airport transfers, private transport, a guide and entry to the listed sights. Flights and meals are extra. Open the itinerary for the full list.</p>
+        </details>
+        <details name="faq">
+          <summary><span aria-hidden="true">03</span>Can you help with visas?</summary>
+          <p>Yes. Tell us where you’re going, when you plan to travel and which passport you hold. We’ll help you check the entry requirements and the documents you’ll need.</p>
+        </details>
+        <details name="faq">
+          <summary><span aria-hidden="true">04</span>Do you arrange airport transfers?</summary>
+          <p>Yes. We can meet you at arrivals and take you back for your flight home. Both featured Kazakhstan packages include airport pickup and drop-off in Almaty.</p>
+        </details>
+        <details name="faq">
+          <summary><span aria-hidden="true">05</span>Can we travel with young children?</summary>
+          <p>Yes. Tell us your children’s ages and what they enjoy. We can plan shorter outings, leave time for breaks and suggest places to stay that suit your family.</p>
+        </details>
+        <details name="faq">
+          <summary><span aria-hidden="true">06</span>How do I book a trip?</summary>
+          <p>Choose “Ask our team” and fill in your trip details. Send the message that opens in WhatsApp. We’ll work out the itinerary and price with you before you confirm.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer" aria-label="Safaréa Trips">
+    <svg class="footer-contours" aria-hidden="true" viewBox="0 0 375 210">
+      <path transform="translate(0 0)" d="M0 -10C83 76 196 3 242 80S333 111 390 209"/>
+      <path transform="translate(13 -6)" d="M0 -10C83 76 196 3 242 80S333 111 390 209"/>
+      <path transform="translate(26 -12)" d="M0 -10C83 76 196 3 242 80S333 111 390 209"/>
+      <path transform="translate(39 -18)" d="M0 -10C83 76 196 3 242 80S333 111 390 209"/>
+      <path transform="translate(52 -24)" d="M0 -10C83 76 196 3 242 80S333 111 390 209"/>
+      <path transform="translate(65 -30)" d="M0 -10C83 76 196 3 242 80S333 111 390 209"/>
+      <path transform="translate(78 -36)" d="M0 -10C83 76 196 3 242 80S333 111 390 209"/>
+      <path transform="translate(91 -42)" d="M0 -10C83 76 196 3 242 80S333 111 390 209"/>
+      <path transform="translate(104 -48)" d="M0 -10C83 76 196 3 242 80S333 111 390 209"/>
+      <path transform="translate(117 -54)" d="M0 -10C83 76 196 3 242 80S333 111 390 209"/>
+      <path transform="translate(130 -60)" d="M0 -10C83 76 196 3 242 80S333 111 390 209"/>
+      <path transform="translate(143 -66)" d="M0 -10C83 76 196 3 242 80S333 111 390 209"/>
+      <path transform="translate(156 -72)" d="M0 -10C83 76 196 3 242 80S333 111 390 209"/>
+      <path transform="translate(169 -78)" d="M0 -10C83 76 196 3 242 80S333 111 390 209"/>
+    </svg>
+    <div class="footer-columns">
+      <div>
+        <a href="#top" class="brand" aria-label="Safaréa Trips home">
+          <img src="assets/mark.png" alt="" width="220" height="205">
+          <span>Safaréa <small>Trips</small></span>
+        </a>
+        <p class="footer-tagline">Where every journey <em>becomes a story.</em></p>
+        <a class="footer-chat tag" href="https://wa.me/77066545969" target="_blank" rel="noopener">
+          Chat on WhatsApp <svg aria-hidden="true"><use href="#arrow"/></svg>
+        </a>
+      </div>
+      <div>
+        <h2 class="tag" id="footer-explore">Explore Safaréa</h2>
+        <nav aria-labelledby="footer-explore">
+          <a href="#story">Our story</a>
+          <a href="#numbers">Safaréa in numbers</a>
+          <a href="#destinations">Destinations</a>
+          <a href="#travel-styles">Travel styles</a>
+          <a href="#journey">How it works</a>
+          <a href="#services">Our services</a>
+          <a href="#packages">Featured packages</a>
+          <a href="#reviews">Safaréa stories</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+      </div>
+      <div>
+        <h2 class="tag">Contact us</h2>
+        <div class="footer-contact">
+          <span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22S4.3 14.8 4.3 9.6a7.7 7.7 0 1 1 15.4 0C19.7 14.8 12 22 12 22Z"/><circle cx="12" cy="9.6" r="2.8"/></svg>Almaty, Kazakhstan</span>
+          <a href="https://wa.me/77066545969" target="_blank" rel="noopener" title="Chat on WhatsApp"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 2H3C1 3 2 9 5 14S15 22 20 22Q22 22 22 20V16L16 14 14 17Q9 14 7 10L10 8 8 2Z"/></svg>+7 706 654 5969</a>
+          <a href="https://wa.me/919656694856" target="_blank" rel="noopener" title="Chat on WhatsApp"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 2H3C1 3 2 9 5 14S15 22 20 22Q22 22 22 20V16L16 14 14 17Q9 14 7 10L10 8 8 2Z"/></svg>+91 96566 94856</a>
+          <a href="mailto:safarea.trips@gmail.com"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 5H22V19H2ZM2 6 12 14 22 6"/></svg>safarea.trips@gmail.com</a>
+        </div>
+        <div class="footer-social">
+          <a aria-label="Instagram" href="https://www.instagram.com/safarea._trips/" rel="noopener" target="_blank"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.4"/><circle cx="17.7" cy="6.5" r="1.15" fill="currentColor" stroke="none"/></svg></a>
+          <a aria-label="Facebook" href="https://www.facebook.com/profile.php?id=61597177464045" rel="noopener" target="_blank"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M10 22V13.3H7V10H10V7.2Q10 2 15 2H18V5.4H16Q14 5.4 14 7.2V10H17.7L17 13.3H14V22Z"/></svg></a>
+          <a aria-label="WhatsApp" href="https://wa.me/77066545969" rel="noopener" target="_blank"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3.7 17A9.6 9.6 0 1 1 7.1 20.2L2 22Z"/><path fill="currentColor" stroke="none" d="M8 6.6Q6 8.5 7.5 11.3Q10 16 15 17Q17.6 17 17.6 14L14.4 12.6 13 14.2Q11 13.5 9.7 11L11 9.6 9.6 6.6Z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-signature" aria-hidden="true">
+      <svg viewBox="0 0 1440 228" preserveAspectRatio="none"><text x="40" y="206" textLength="1360" lengthAdjust="spacingAndGlyphs" fill="currentColor" stroke="none" font-family="Cormorant" font-size="262">SAFARÉA</text></svg>
+    </div>
+    <div class="footer-strip">
+      <span>© <span id="copyright-year">2026</span> Safaréa Trips | Hf. All rights reserved.</span>
+      <div class="footer-policies">
+        <button type="button" data-open="terms" aria-haspopup="dialog">Terms &amp; Conditions</button>
+        <button type="button" data-open="privacy" aria-haspopup="dialog">Privacy Policy</button>
+      </div>
+      <a class="back-top tag" href="#top">Back to top
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22V2M4 10l8-8 8 8"/></svg></span>
+      </a>
+    </div>
+  </footer>
+
+  <dialog class="legal" id="terms" aria-labelledby="terms-title">
+    <header>
+      <p class="tag">Safaréa Trips</p>
+      <h2 id="terms-title">Terms &amp; <em>Conditions</em></h2>
+    </header>
+    <article tabindex="0" aria-labelledby="terms-title">
+      <h3>Planning and booking</h3>
+      <p>Safaréa Trips is based in Almaty, Kazakhstan. This website helps you explore trips and request a quote. An enquiry or WhatsApp message does not reserve a place. Before you commit, check the written travel agreement for the provider’s legal identity, its role, dates, itinerary, services, booking confirmation and payment requirements. Keep your agreement, receipts and travel vouchers.</p>
+      <h3>Prices and payments</h3>
+      <p>Prices marked “from” are starting prices. Dates, accommodation, availability and group size affect the quote. Check the currency, taxes, fees, deposit, balance and due dates in your written offer. This site does not take payments. Verify payment instructions with the team using the contact details below.</p>
+      <h3>What your trip includes</h3>
+      <p>Check the inclusions and exclusions for your chosen itinerary. For example, flights and meals are extra on the two featured Kazakhstan packages. Photos and illustrations show what a destination can look like. Some images are digitally enhanced or generated. Specific rooms, views and weather vary.</p>
+      <h3>Changes, cancellations and refunds</h3>
+      <p>Contact us promptly in writing with your booking reference and the change you want. Ask about any change in cost before agreeing. Where Kazakhstan’s tourism law applies, you may cancel before departure, subject to actual expenses incurred for services provided before notice. Ask for an itemised calculation. Your agreement and applicable law determine the refund amount, method and timing. Mandatory rights take priority over supplier conditions.</p>
+      <h3>Disruption or changes by a provider</h3>
+      <p>Weather, closures or transport disruptions may affect your route. If arrangements change, ask about alternatives, revised costs and your rights to cancel, receive a refund or seek compensation. Neither an itinerary change nor a supplier’s involvement removes rights or obligations imposed by law.</p>
+      <h3>Documents, health and insurance</h3>
+      <p>Check current passport, visa, transit, vaccination and entry rules with the relevant authorities. Arrange any permissions for minors. Visa and border decisions rest with the authorities. Check the insurance included in your agreement and any compulsory cover. Consider additional medical, evacuation and cancellation cover for your activities. Tell us about access needs before booking.</p>
+      <h3>While travelling</h3>
+      <p>Follow local law, safety instructions and site rules. Contact local emergency services in an emergency. Tell the team promptly if a service is missing or unsafe so we can help. Keep relevant receipts and records.</p>
+      <h3>Complaints and legal rights</h3>
+      <p>Send your booking reference, dates, a description of the issue and the outcome you seek to the email below. You can also use the consumer authorities or courts available to you. Your written agreement governs the booked services, subject to mandatory law. These terms do not waive consumer protections or limit liability where prohibited.</p>
+      <h3>Using this site</h3>
+      <p>Use the site lawfully. The brand, text, photos and films belong to Safaréa or their respective owners. Please ask before reusing them commercially. Third-party websites and messaging services have their own terms. Changes to these website terms do not rewrite a confirmed agreement.</p>
+      <h3>Contact Safaréa Trips</h3>
+      <p>Almaty, Kazakhstan<br><a href="mailto:safarea.trips@gmail.com">safarea.trips@gmail.com</a><br><a href="https://wa.me/77066545969" target="_blank" rel="noopener" title="Chat on WhatsApp">+7 706 654 5969</a></p>
+    </article>
+  </dialog>
+
+  <dialog class="legal" id="privacy" aria-labelledby="privacy-title">
+    <header>
+      <p class="tag">Safaréa Trips</p>
+      <h2 id="privacy-title">Privacy <em>Policy</em></h2>
+    </header>
+    <article tabindex="0" aria-labelledby="privacy-title">
+      <h3>Who handles your information</h3>
+      <p>This notice describes enquiries and trip planning with Safaréa Trips in Almaty, Kazakhstan. Contact us below with privacy questions or to exercise your rights.</p>
+      <h3>What you share</h3>
+      <p>The trip form asks for your name, WhatsApp number, destination, travel date and group size. You can add a package, travel style and message. Please leave out passport scans, payment card details and medical records. If more information is needed to arrange travel, ask us how to provide it securely.</p>
+      <h3>What happens on WhatsApp</h3>
+      <p>The website prepares your enquiry in your browser. Selecting “Continue to WhatsApp” puts the details in a link to WhatsApp. WhatsApp receives that draft when the link opens, even if you decide not to send it. The link may appear in your browser history. Our team receives your message when you send it. The form has no separate website database. You can also call or email us.</p>
+      <h3>How we use information</h3>
+      <p>We use relevant details to reply, prepare quotes, arrange requested bookings, coordinate travel, help during your trip and handle payments, records and complaints. If you book, suppliers may need traveller names, dates of birth or travel document details. We seek consent where required and use legal exceptions only where they apply. Reading this notice alone does not give consent.</p>
+      <h3>Who may receive your details</h3>
+      <p>We may share necessary details with accommodation providers, guides, transport operators, booking partners, insurers and service providers involved in your trip. We may disclose information to authorities when legally required. Partners and messaging services may process data abroad. International transfers are subject to applicable safeguards and consent requirements.</p>
+      <h3>Browsing, cookies and social media</h3>
+      <p>The web host may log technical details such as IP address, browser and request time to deliver and protect the site. This version has no site analytics or advertising scripts. Opening a video story loads a Facebook player which can receive device and network information and use cookies. Instagram, Facebook and WhatsApp apply their own privacy settings and policies. You can control cookies in your browser or skip embedded videos.</p>
+      <h3>Children, companions and photos</h3>
+      <p>An adult should enquire for children. Only share another person’s information with appropriate authority, including guardian permission where required. Guest photos and stories are a separate use of information. Contact us about permissions, corrections or removal of a featured photo or video.</p>
+      <h3>Storage and security</h3>
+      <p>We retain contact and booking information for the purposes described above and for any legally required period. When those purposes and obligations end, we delete the information or remove identifying details as applicable. Kazakhstan’s data storage and protection rules apply where required. Ask us about storage, access controls and retention for your particular record. External services may retain their own copies. No online channel can guarantee complete security.</p>
+      <h3>Your choices and rights</h3>
+      <p>You can ask what data we hold, where it came from, how we use it, who receives it and how long it is kept. You may request correction, blocking, anonymisation or deletion where applicable. You may withdraw consent subject to legal restrictions and outstanding obligations. This may affect services that require those details. We may need to verify your identity. You can also complain to the competent authority or a court.</p>
+      <h3>Changes to this notice</h3>
+      <p>We will update this notice if the way the site or our services handle personal information changes. Contact us with any questions about the current version.</p>
+      <h3>Contact Safaréa Trips</h3>
+      <p>Almaty, Kazakhstan<br><a href="mailto:safarea.trips@gmail.com">safarea.trips@gmail.com</a><br><a href="https://wa.me/77066545969" target="_blank" rel="noopener" title="Chat on WhatsApp">+7 706 654 5969</a></p>
+    </article>
+  </dialog>
+
+  <dialog id="story-viewer" aria-labelledby="reel-title" aria-describedby="story-description">
+    <div class="reel-media"></div>
+    <div class="story-copy">
+      <h3 id="reel-title"></h3>
+      <p id="story-description"></p>
+    </div>
+    <a class="tag" target="_blank" rel="noopener">Watch on Facebook ↗</a>
+  </dialog>
+  <dialog id="itinerary" aria-labelledby="itinerary-title">
+    <header>
+      <p class="package-duration tag"></p>
+      <h2 id="itinerary-title">Kazakhstan <em></em></h2>
+      <div role="tablist" aria-label="Package details">
+        <button role="tab" id="tab-days" aria-controls="tour-days" aria-selected="true">Itinerary</button>
+        <button role="tab" id="tab-included" aria-controls="tour-included" aria-selected="false" tabindex="-1">Inclusions</button>
+        <button role="tab" id="tab-extra" aria-controls="tour-extra" aria-selected="false" tabindex="-1">Exclusions</button>
+      </div>
+    </header>
+    <div class="tour-scroll">
+      <div id="tour-days" role="tabpanel" aria-labelledby="tab-days"></div>
+      <div id="tour-included" role="tabpanel" aria-labelledby="tab-included" tabindex="0" hidden>
+        <ul>
+          <li>Airport pickup and drop-off in Almaty</li>
+          <li>Apartment accommodation in Almaty</li>
+          <li>Private vehicle for sightseeing</li>
+          <li>English- and Russian-speaking guide</li>
+          <li>Shymbulak cable car and Kok Tobe bus</li>
+          <li>Eco-post fees and entry tickets for the listed sights</li>
+          <li data-signature>One night in an A-frame cabin in Saty</li>
+          <li data-signature>UAZ transfer to Kaindy Lake</li>
+        </ul>
+      </div>
+      <div id="tour-extra" role="tabpanel" aria-labelledby="tab-extra" tabindex="0" hidden>
+        <ul>
+          <li>Flights</li>
+          <li>Meals, including breakfast</li>
+          <li>Horse rides and boat rides at Kolsai Lake</li>
+          <li>Activities outside the confirmed itinerary</li>
+        </ul>
+      </div>
+    </div>
+    <footer class="package-actions">
+      <p class="package-price">From <span></span> per person</p>
+      <button class="cta tag" data-open="enquiry" data-country="Kazakhstan" aria-haspopup="dialog">Enquire now <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    </footer>
+  </dialog>
+  <dialog id="menu" aria-label="Main menu">
+    <div class="menu-view grid">
+      <div class="menu-picture photo" aria-hidden="true"><img src="assets/images/bridge.webp" alt=""></div>
+      <nav class="menu-links flex flex-col justify-center" aria-label="Main">
+        <span class="tag">Safaréa Trips</span>
+        <button data-close>Home</button>
+        <a href="#story" data-close>Our story</a>
+        <a href="#destinations" data-close>Six countries</a>
+        <a href="#travel-styles" data-close>Travel styles</a>
+        <a href="#journey" data-close>How it works</a>
+        <a href="#services" data-close>Our services</a>
+        <a href="#packages" data-close>Featured packages</a>
+        <a href="#reviews" data-close>Safaréa stories</a>
+        <a href="#faq" data-close>FAQ</a>
+        <button data-open="enquiry">Plan a trip <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        <a href="https://wa.me/77066545969" target="_blank" rel="noopener" title="Chat on WhatsApp">+7 706 654 5969</a>
+      </nav>
+    </div>
+  </dialog>
+  <dialog id="enquiry" aria-labelledby="plan-title">
+    <div class="paper">
+      <p class="tag">Safaréa Trips</p>
+      <h2 id="plan-title">Plan a trip</h2>
+      <form class="grid grid-cols-2" id="trip-form">
+        <label class="col-span-2">Your name<input name="guest" required autocomplete="name" maxlength="80" pattern=".*\S.*"></label>
+        <label class="col-span-2">WhatsApp number<input type="tel" name="phone" required autocomplete="tel" placeholder="+7 000 000 0000" maxlength="26"></label>
+        <label class="col-span-2">Destination
+          <select name="country" required>
+            <option value="">Choose a country</option>
+            <option>Kazakhstan</option><option>Kyrgyzstan</option><option>Uzbekistan</option>
+            <option>Georgia</option><option>Azerbaijan</option><option>Armenia</option>
+          </select>
+        </label>
+        <label class="col-span-2" id="package-field" hidden>Package (optional)
+          <select name="tour">
+            <option value="">Custom itinerary</option>
+            <option>Kazakhstan Classic</option>
+            <option>Kazakhstan Signature</option>
+          </select>
+        </label>
+        <label class="col-span-2">Travel style (optional)
+          <select name="travelStyle">
+            <option value="">Choose a travel style</option>
+            <option>Family holidays</option>
+            <option>Honeymoons</option>
+            <option>Group trips</option>
+            <option>Solo travel</option>
+            <option>Corporate trips</option>
+          </select>
+        </label>
+        <label>Travellers<input type="number" name="group" required min="1" step="1" value="2"></label>
+        <label>Preferred date<input type="date" name="date" required></label>
+        <label class="col-span-2">Message (optional)<textarea name="note" rows="2" maxlength="600"></textarea></label>
+        <p class="col-span-2">Review your message in WhatsApp and tap Send to share it with Safaréa.</p>
+        <button type="submit" class="cta tag col-span-2">Continue to WhatsApp <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      </form>
+    </div>
+  </dialog>
+  <template id="dismiss">
+    <button class="dismiss rounded-full grid place-items-center" data-close aria-label="Close" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+  </template>
+</body>
+</html>

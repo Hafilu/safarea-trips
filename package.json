@@ -1,0 +1,11 @@
+{
+  "name": "safarea-trips",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -i ./src.css -o ./style.css --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.1.13",
+    "tailwindcss": "4.1.13"
+  }
+}
