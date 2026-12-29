@@ -36,7 +36,9 @@ With a key, the browser posts the enquiry once to Web3Forms. Only a successful A
 
 ## Static hosting
 
-Use safarea-site as the project root. The runtime files are index.html, style.css, all top-level JavaScript files and the assets directory. Keep the original media collection outside the published directory.
+Use safarea-site as the project root. Publish index.html, robots.txt, sitemap.xml, style.css, all top-level JavaScript files and the assets directory. Keep the original media collection outside the published directory.
+
+The primary address is https://www.safareatrips.com/. The sitemap lists only the homepage because the sections are anchors on that page. If the primary domain changes, update the canonical URL and structured data in index.html, robots.txt and sitemap.xml together.
 
 The flag and package carousels use Swiper 14.5.0. The flags use flag-icons 7.10.0. Both libraries and their MIT licenses are bundled locally in assets/flags.
 
