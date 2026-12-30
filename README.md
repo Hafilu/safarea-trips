@@ -36,7 +36,7 @@ With a key, the browser posts the enquiry once to Web3Forms. Only a successful A
 
 ## Static hosting
 
-Use safarea-site as the project root. Publish index.html, robots.txt, sitemap.xml, style.css, all top-level JavaScript files and the assets directory. Keep the original media collection outside the published directory.
+Use safarea-site as the project root. Publish index.html, favicon.ico, robots.txt, sitemap.xml, style.css, all top-level JavaScript files and the assets directory. Keep the original media collection outside the published directory.
 
 The primary address is https://www.safareatrips.com/. The sitemap lists only the homepage because the sections are anchors on that page. If the primary domain changes, update the canonical URL and structured data in index.html, robots.txt and sitemap.xml together.
 

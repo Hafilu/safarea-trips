@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "buildCommand": "npm run build && mkdir -p public && cp -R index.html robots.txt sitemap.xml style.css *.js assets public/",
+  "buildCommand": "npm run build && mkdir -p public && cp -R index.html favicon.ico robots.txt sitemap.xml style.css *.js assets public/",
   "outputDirectory": "public"
 }
