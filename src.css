@@ -1404,6 +1404,7 @@ main > section:where(:not(.hero)) {
 .legal h3{font:400 29px/1.08 var(--serif);letter-spacing:-.02em;margin-bottom:9px}
 .legal article p{font-size:17px;line-height:1.55;color:#523e33}
 .legal p+h3{margin-top:27px}
+#analytics-toggle{min-height:44px;color:var(--rust);text-decoration:underline;text-underline-offset:4px}
 .legal a{text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
 .legal a:hover{color:var(--rust)}
 @media(height < 480px){

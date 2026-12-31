@@ -76,6 +76,10 @@ The font licenses for Cormorant Garamond and Jost are in assets/fonts/OFL.txt.
 
 ## Google Analytics 4
 
-The public measurement ID is on the analytics.js script in index.html. The tag runs with analytics and advertising storage denied. It sends cookieless traffic measurements. Visitor and session reports may be incomplete. The site skips the tag for local previews, earlier opt-outs, Do Not Track and Global Privacy Control.
+The public measurement ID is on the analytics.js script in index.html. GA4 loads automatically on the two production HTTPS hostnames without a popup. It uses the standard GA4 cookie setting with a 90-day lifetime and no renewal. Google tag regional defaults deny analytics storage in the EEA, UK and Switzerland, where cookieless signals may be omitted from reports. Advertising storage, Google signals and ad personalization are disabled everywhere.
+
+Do Not Track, Global Privacy Control and previous opt-outs block the tag. The Privacy Policy links let visitors opt out in this browser or restore regional defaults. Opting out clears the site's GA cookies. The site strips the query and fragment from the page URL and sends only the referring origin.
+
+After deploying, open www.safareatrips.com in a browser without tracking blockers and check **Reports → Realtime** in the Safarea Trips property. Local and preview builds do not send traffic.
 
 Keep Enhanced measurement off in the web stream to avoid automatic click, scroll and form events. The site sends no custom interaction events. Clear the measurement ID and redeploy to disable the integration.
